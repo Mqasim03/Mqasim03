@@ -27,7 +27,7 @@
   <tr>
     <td width="33%" valign="top">
       <strong>Product Delivery</strong><br /><br />
-      I take features from requirements and architecture through APIs, UI, testing, deployment, and production support.
+      I take features from requirements and architecture through APIs, UI, Scalability, Performance, testing, deployment, and production support.
     </td>
     <td width="33%" valign="top">
       <strong>Scalable Systems</strong><br /><br />
