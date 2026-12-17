@@ -320,11 +320,37 @@ Responsive digital solutions platform designed for a fast, consistent web experi
 
 ---
 
-## Contribution Snake
+
+---
+
+## Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mqasim03/Mqasim03/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Mqasim03/Mqasim03/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Mqasim03/Mqasim03/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/Mqasim03/Mqasim03/output/github-contribution-grid-snake.svg"
+      width="100%"
+      alt="Muhammad Qasim GitHub Contribution Snake"
+    />
+  </picture>
 </p>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Mqasim03/Mqasim03/output/github-contribution-grid-snake-premium.svg"
+    width="100%"
+    alt="Premium Teal and Blue Contribution Animation"
+  />
+</p>
+
 
 ---
 
