@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Muhammad Qasim - Full-Stack Engineer and Tech Lead" />
 </p>
@@ -12,193 +13,342 @@
   <a href="mailto:mqasim03085@gmail.com">
     <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
   </a>
+  <a href="https://github.com/Mqasim03">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  </a>
+</p>
+
+<h3 align="center">
+  Full-Stack Engineer · SaaS Architect · Technical Lead
+</h3>
+
+<p align="center">
+  Building reliable, scalable and production-ready software products.
 </p>
 
 <p align="center">
-  <strong>Product-minded full-stack engineer building reliable systems from architecture to production.</strong><br />
-  <sub>3+ years across SaaS products, enterprise CRMs, real-time platforms, automation, AI integrations and technical leadership.</sub>
+  <img src="https://img.shields.io/badge/Focus-SaaS%20%26%20Enterprise%20Systems-111827?style=flat-square&logo=codefactor&logoColor=2DD4BF" />
+  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-111827?style=flat-square&logo=github&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Approach-Product%20Engineering-111827?style=flat-square&logo=target&logoColor=34D399" />
 </p>
 
 ---
 
-## Engineering Profile
+## About Me
+
+I'm Muhammad Qasim, a Full-Stack Engineer and Tech Lead focused on designing, developing and delivering production-ready software.
+
+I work across the complete product lifecycle — from system architecture and database design to frontend development, backend engineering, real-time communication, deployment and production optimization.
+
+My engineering interests include:
+
+- Scalable SaaS and multi-tenant applications
+- Enterprise CRM, ERP and business platforms
+- Real-time communication and event-driven systems
+- Workflow automation and AI integrations
+- API architecture and database optimization
+- Cloud infrastructure and production engineering
+- Technical leadership and engineering collaboration
+
+---
+
+## Engineering Expertise
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>Product Delivery</strong><br /><br />
-      I take features from requirements and architecture through APIs, UI, Scalability, Performance, testing, deployment, and production support.
-    </td>
-    <td width="33%" valign="top">
-      <strong>Scalable Systems</strong><br /><br />
-      I design modular backends, background processing, real-time workflows, data layers, and cloud-ready services.
-    </td>
-    <td width="33%" valign="top">
-      <strong>Technical Leadership</strong><br /><br />
-      I support sprint planning, code reviews, engineering decisions, mentoring, and dependable team delivery.
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### Product Engineering
+
+- End-to-end product development
+- System architecture and planning
+- REST API design and integration
+- Frontend and backend engineering
+- Database modeling and optimization
+- Testing and production deployment
+
+</td>
+<td width="50%" valign="top">
+
+### Scalable Systems
+
+- Multi-tenant SaaS architecture
+- Real-time event processing
+- Background task processing
+- Role-based access control
+- Performance optimization
+- Security and reliability
+
+</td>
+</tr>
 </table>
 
-### Current Focus
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Building</strong>
-      <ul>
-        <li>Scalable SaaS and CRM platforms</li>
-        <li>Real-time communication products</li>
-        <li>Workflow and business-process automation</li>
-        <li>Analytics-driven operational dashboards</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Growing</strong>
-      <ul>
-        <li>Kubernetes and production orchestration</li>
-        <li>Advanced DevOps and observability</li>
-        <li>Applied AI and LLM integrations</li>
-        <li>System design for high-scale workloads</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
 ---
 
-## Technical Toolkit
+## Technical Stack
 
-**Frontend**
+### Frontend Development
 
 <p>
-  <img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=60A5FA" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=FACC15" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Redux-111827?style=flat-square&logo=redux&logoColor=A78BFA" alt="Redux" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux&theme=dark" />
 </p>
 
-**Backend and Real-Time**
+### Backend Development
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=4ADE80" alt="Node.js" />
-  <img src="https://img.shields.io/badge/NestJS-111827?style=flat-square&logo=nestjs&logoColor=FB7185" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
-  <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=FBBF24" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-111827?style=flat-square&logo=django&logoColor=34D399" alt="Django" />
-  <img src="https://img.shields.io/badge/Socket.IO-111827?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO" />
+<img src="https://skillicons.dev/icons?i=python,django,nodejs,express,nestjs&theme=dark" />
 </p>
 
-**Data, Cloud, and Delivery**
+### Database and Infrastructure
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=4ADE80" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-111827?style=flat-square&logo=redis&logoColor=F87171" alt="Redis" />
-  <img src="https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonwebservices&logoColor=FBBF24" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=FB7185" alt="Git" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql,aws,docker,nginx,linux,git,github&theme=dark" />
+</p>
+
+### Engineering Areas
+
+<p align="left">
+<img src="https://img.shields.io/badge/REST%20APIs-111827?style=flat-square&logo=fastapi&logoColor=2DD4BF" />
+<img src="https://img.shields.io/badge/WebSockets-111827?style=flat-square&logo=socketdotio&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Celery-111827?style=flat-square&logo=celery&logoColor=34D399" />
+<img src="https://img.shields.io/badge/CI%2FCD-111827?style=flat-square&logo=githubactions&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/System%20Design-111827?style=flat-square&logo=blueprint&logoColor=FBBF24" />
+<img src="https://img.shields.io/badge/AI%20Integrations-111827?style=flat-square&logo=openai&logoColor=FFFFFF" />
 </p>
 
 ---
 
-## Selected Product Work
+## Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>CallLoom</h3>
-      <p>calllom is a real time call traking system inbound and outbound calls track and people lookup functionalites availablb.</p>
-      <p><code>React</code> <code>Node.js</code> <code>Socket.IO</code> <code>MongoDB</code></p>
-      <a href="https://callloom.com"><strong>View product →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>ScoreTab</h3>
-      <p>Live scoreboard and analytics SaaS with real-time operational visibility.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Redis</code></p>
-      <a href="https://reporting.veeivs.com/login"><strong>View product →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Devspero</h3>
-      <p>Developer collaboration workspace for structured team communication and delivery.</p>
-      <p><code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code></p>
-      <a href="https://devspero.com/"><strong>View product →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>SSI CRM</h3>
-      <p>Enterprise CRM with workflow automation, operational tools, and structured customer data.</p>
-      <p><code>React</code> <code>Django</code> <code>PostgreSQL</code></p>
-      <a href="https://crm.ssi-medicare.com"><strong>View product →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Auto Shield</h3>
-      <p>Lead-verification and workflow automation platform with testing and compliance tooling.</p>
-      <p><code>Next.js</code> <code>Node.js</code> <code>Automation</code></p>
-      <a href="https://to-shidl-jornaya-testing.vercel.app"><strong>View product →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>ShieldMyLife</h3>
-      <p>Insurance policy and claims-management experience focused on clear customer workflows.</p>
-      <p><code>React</code> <code>Node.js</code> <code>Tailwind CSS</code></p>
-      <a href="https://shieldmylife.com/"><strong>View product →</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Email Tracking Pro</h3>
-      <p>Open-and-click tracking analytics with event processing and reporting dashboards.</p>
-      <p><code>Node.js</code> <code>React</code> <code>Redis</code></p>
-      <a href="https://mailtrack.veeivs.com/"><strong>View product →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>KeyNou</h3>
-      <p>Responsive digital-solutions platform built for a fast and consistent web experience.</p>
-      <p><code>React</code> <code>Express</code> <code>AWS</code></p>
-      <a href="https://keynou.com"><strong>View product →</strong></a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### CallLoom
+
+Real-time inbound and outbound call tracking platform with agent activity, contact lookup, call history and operational visibility.
+
+**Engineering highlights**
+- Real-time event processing
+- Live agent monitoring
+- Call tracking and history
+- Contact lookup and analytics
+
+**Stack:** React · Node.js · Socket.IO · MongoDB
+
+<a href="https://callloom.com">Explore CallLoom →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ScoreTab
+
+Live scoreboard and analytics SaaS designed to provide real-time operational visibility and reporting.
+
+**Engineering highlights**
+- Live reporting
+- Analytics dashboards
+- Real-time data visibility
+
+**Stack:** Next.js · TypeScript · Redis
+
+<a href="https://reporting.veeivs.com/login">Explore ScoreTab →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Devspero
+
+Software development and product engineering platform delivering custom applications and business solutions.
+
+**Engineering highlights**
+- Product development
+- Application architecture
+- Business workflow solutions
+
+**Stack:** Next.js · NestJS · PostgreSQL
+
+<a href="https://devspero.com/">Explore Devspero →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### SSI CRM
+
+Enterprise CRM platform for structured customer management, operational workflows and business automation.
+
+**Engineering highlights**
+- Role-based permissions
+- Workflow automation
+- Customer data management
+- Operational dashboards
+
+**Stack:** React · Django · PostgreSQL
+
+<a href="https://crm.ssi-medicare.com">Explore CRM →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Auto Shield
+
+Lead verification and workflow automation platform with testing and compliance-oriented tooling.
+
+**Stack:** Next.js · Node.js · Automation
+
+<a href="https://to-shidl-jornaya-testing.vercel.app">Explore Auto Shield →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ShieldMyLife
+
+Insurance policy and claims-management experience focused on structured customer workflows.
+
+**Stack:** React · Node.js · Tailwind CSS
+
+<a href="https://shieldmylife.com/">Explore ShieldMyLife →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Email Tracking Pro
+
+Email engagement tracking platform with open and click analytics, event processing and reporting.
+
+**Stack:** Node.js · React · Redis
+
+<a href="https://mailtrack.veeivs.com/">Explore Email Tracking →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### KeyNou
+
+Responsive digital solutions platform designed for a fast, consistent web experience.
+
+**Stack:** React · Express · AWS
+
+<a href="https://keynou.com">Explore KeyNou →</a>
+
+</td>
+</tr>
 </table>
 
 <p align="center">
-  <a href="https://my-portfolio-nine-sigma-22.vercel.app/"><strong>Explore more work and case studies →</strong></a>
+<a href="https://qasim.devspero.com/">
+<strong>Explore my portfolio and more case studies →</strong>
+</a>
 </p>
 
 ---
 
-## GitHub Engineering Activity
+## GitHub Statistics
 
 <p align="center">
-  <img src="./assets/github-metrics.svg" width="100%" alt="Muhammad Qasim GitHub metrics and contribution analytics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mqasim03&show_icons=true&hide_border=true&bg_color=111827&title_color=2DD4BF&icon_color=38BDF8&text_color=E5E7EB&ring_color=2DD4BF&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mqasim03&layout=compact&hide_border=true&bg_color=111827&title_color=2DD4BF&text_color=E5E7EB&langs_count=8" alt="Top Languages" />
 </p>
-
-> The analytics image is generated inside this repository by GitHub Actions. It does not depend on a username placeholder in the README.
 
 ---
 
-## Certifications
+## Contribution Streak
 
-- AWS Certified Solutions Architect - Associate
+<p align="center">
+  <img width="80%" src="https://streak-stats.demolab.com?user=Mqasim03&theme=dark&hide_border=true&background=111827&ring=2DD4BF&fire=38BDF8&currStreakLabel=2DD4BF&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mqasim03&bg_color=111827&color=E5E7EB&line=2DD4BF&point=38BDF8&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity" />
+</p>
+
+---
+
+## GitHub Achievements
+
+<p align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Mqasim03&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=12&margin-h=12" alt="GitHub Profile Trophies" />
+</p>
+
+---
+
+## Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mqasim03/Mqasim03/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+</p>
+
+---
+
+## Certifications & Professional Development
+
+- AWS Certified Solutions Architect – Associate
 - Professional Scrum Master (PSM I)
 - Advanced React and Node.js coursework
+- Continuous learning in system design, DevOps, cloud infrastructure and applied AI
 
 ---
 
+## Current Engineering Focus
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Building**
+
+- Scalable SaaS platforms
+- Enterprise CRM and ERP systems
+- Real-time applications
+- Business automation
+- Analytics-driven dashboards
+
+</td>
+<td width="50%" valign="top">
+
+**Exploring**
+
+- Kubernetes and orchestration
+- Advanced DevOps
+- Observability and monitoring
+- Applied AI and LLM integrations
+- Distributed system architecture
+
+</td>
+</tr>
+</table>
+
+---
+
+## Let's Connect
+
+I'm open to collaborating on meaningful software products, engineering teams, SaaS platforms and challenging technical projects.
+
 <p align="center">
-  <strong>Open to full-time, freelance, and product-engineering opportunities.</strong><br />
-  SaaS platforms · CRM systems · automation · real-time applications · technical leadership
+  <a href="https://qasim.devspero.com/">
+    <img src="https://img.shields.io/badge/Portfolio-2DD4BF?style=for-the-badge&logo=vercel&logoColor=111827" />
+  </a>
+  <a href="https://www.linkedin.com/in/muhammad-qasim-04226627a/">
+    <img src="https://img.shields.io/badge/LinkedIn-38BDF8?style=for-the-badge&logo=linkedin&logoColor=111827" />
+  </a>
+  <a href="mailto:mqasim03085@gmail.com">
+    <img src="https://img.shields.io/badge/Email-F87171?style=for-the-badge&logo=gmail&logoColor=111827" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="mailto:mqasim03085@gmail.com">
-    <img src="https://img.shields.io/badge/Start_a_conversation-2DD4BF?style=for-the-badge&logo=gmail&logoColor=07111F" alt="Email Muhammad Qasim" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-qasim-04226627a/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-38BDF8?style=for-the-badge&logo=linkedin&logoColor=07111F" alt="Connect on LinkedIn" />
-  </a>
+  <strong>Building products. Solving problems. Engineering for scale.</strong>
 </p>
