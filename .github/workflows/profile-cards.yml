@@ -1,0 +1,30 @@
+
+name: Generate GitHub Profile Cards
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate profile cards
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: Mqasim03
+          cards: overview,contributions,lifetime,rhythm,repositories,languages
+          output-dir: assets/github
+          themes: dark
+          palette: green
+          commit: true
+          commit-message: "Update GitHub profile cards [skip ci]"
