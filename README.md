@@ -255,8 +255,11 @@ Responsive digital solutions platform designed for a fast, consistent web experi
 ## GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mqasim03&show_icons=true&hide_border=true&bg_color=111827&title_color=2DD4BF&icon_color=38BDF8&text_color=E5E7EB&ring_color=2DD4BF&include_all_commits=true" alt="GitHub Statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mqasim03&layout=compact&hide_border=true&bg_color=111827&title_color=2DD4BF&text_color=E5E7EB&langs_count=8" alt="Top Languages" />
+  <img
+    src="./assets/github/overview.dark.svg"
+    width="100%"
+    alt="GitHub Statistics Overview"
+  />
 </p>
 
 ---
@@ -272,7 +275,19 @@ Responsive digital solutions platform designed for a fast, consistent web experi
 ## Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mqasim03&bg_color=111827&color=E5E7EB&line=2DD4BF&point=38BDF8&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity" />
+  <img
+    src="./assets/github/contributions.dark.svg"
+    width="100%"
+    alt="GitHub Contribution Calendar and Streak"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="./assets/github/lifetime.dark.svg"
+    width="100%"
+    alt="GitHub Lifetime Contribution History"
+  />
 </p>
 
 ---
@@ -280,7 +295,27 @@ Responsive digital solutions platform designed for a fast, consistent web experi
 ## GitHub Achievements
 
 <p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Mqasim03&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=12&margin-h=12" alt="GitHub Profile Trophies" />
+  <img
+    src="./assets/github/repositories.dark.svg"
+    width="100%"
+    alt="GitHub Repository Rankings"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="./assets/github/languages.dark.svg"
+    width="100%"
+    alt="GitHub Language Distribution"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="./assets/github/rhythm.dark.svg"
+    width="100%"
+    alt="GitHub Coding Activity Rhythm"
+  />
 </p>
 
 ---
