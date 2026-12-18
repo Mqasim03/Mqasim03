@@ -396,7 +396,7 @@ Responsive digital solutions platform designed for a fast, consistent web experi
 
 ## Let's Connect
 
-I'm open to collaborating on meaningful software products, engineering teams, SaaS platforms and challenging technical projects.
+I'm open to collaboration on meaningful software products, engineering teams, SaaS platforms and challenging technical projects.
 
 <p align="center">
   <a href="https://qasim.devspero.com/">
