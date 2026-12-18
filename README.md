@@ -38,7 +38,7 @@
 
 I'm Muhammad Qasim, a Full-Stack Engineer and Tech Lead focused on designing, developing and delivering production-ready software.
 
-I work across the complete product lifecycle — from system architecture and database design to frontend development, backend engineering, real-time communication, deployment and production optimization.
+I work across the complete product lifecycle — from system architecture and database design to frontend development, backend engineering, real-time communication, deployment and production optimization and security risk reduced.
 
 My engineering interests include:
 
