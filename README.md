@@ -45,7 +45,7 @@ My engineering interests include:
 - Scalable SaaS and multi-tenant applications
 - Enterprise CRM, ERP and business platforms
 - Real-time communication and event-driven systems
-- Workflow automation and AI integrations
+- Workflow automation and AI integration
 - API architecture and database optimization
 - Cloud infrastructure and production engineering
 - Technical leadership and engineering collaboration
